@@ -1,0 +1,21 @@
+INPUT_DIM  = 9
+HIDDEN1    = 16
+HIDDEN2    = 8
+OUTPUT_DIM = 4
+
+TOTAL_WEIGHTS = (
+    INPUT_DIM * HIDDEN1 + HIDDEN1 +
+    HIDDEN1 * HIDDEN2   + HIDDEN2 +
+    HIDDEN2 * OUTPUT_DIM + OUTPUT_DIM
+)  # 332
+
+CLASS_NAMES = ["STILL", "WALKING", "SHAKING", "TAPPING"]
+
+LAYER_SHAPES = [
+    (INPUT_DIM, HIDDEN1),   # W1
+    (HIDDEN1,),             # b1
+    (HIDDEN1, HIDDEN2),     # W2
+    (HIDDEN2,),             # b2
+    (HIDDEN2, OUTPUT_DIM),  # W3
+    (OUTPUT_DIM,),          # b3
+]

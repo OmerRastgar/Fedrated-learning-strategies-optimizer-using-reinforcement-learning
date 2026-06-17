@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# data & models
+data/
+rl_environment/logs/
+rl_environment/models/
+rl_environment/mujoco_models/
+*.zip
+*.pkl
+*.db
+
+# env
+.env
+.venv
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
